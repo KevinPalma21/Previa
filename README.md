@@ -1,4 +1,4 @@
-# VisitReady
+# Previa
 
 **Helping families get ready for appointments.**
 
@@ -7,7 +7,7 @@
 ![OpenAI](https://img.shields.io/badge/AI-OpenAI_API-412991)
 ![Pydantic](https://img.shields.io/badge/Validation-Pydantic-E92063)
 
-VisitReady is a Python and Streamlit portfolio prototype that helps a caregiver
+Previa is a Python and Streamlit portfolio prototype that helps a caregiver
 identify unresolved appointment-preparation needs, find sourced public logistics
 guidance, and request care-team review. A Python coordinator connects four
 conditional AI roles and enforces the workflow's rules.
@@ -23,7 +23,7 @@ An appointment can be scheduled while important preparation remains unresolved:
 a ride is uncertain, paperwork is unclear, or the caregiver does not know where
 to park. A calendar entry alone does not explain what still needs attention.
 
-VisitReady explores a clearer preparation experience: answer supported logistics
+Previa explores a clearer preparation experience: answer supported logistics
 questions from curated public guidance, preserve uncertainty, and make reported
 needs visible for follow-up. It has not been evaluated for reducing missed visits.
 
@@ -149,7 +149,7 @@ OPENAI_MODEL=replace-with-your-model-id
 ```
 
 Use an API model ID available to your account that supports the structured-output
-calls used by this project. If you already run VisitReady, reuse your working model
+calls used by this project. If you already run Previa, reuse your working model
 setting locally. The model is configured by this file, not by your ChatGPT selection.
 Your private `.env` is deliberately excluded from this source package and from Git.
 
@@ -220,7 +220,7 @@ remain in `data/`. This package starts with no saved sessions or old tickets.
 ## Repository map
 
 ```text
-VisitReady/
+Previa/
   app.py                      Streamlit entry point
   caregiver_view.py           Caregiver interface
   coordinator.py              Workflow control and explicit review submission
