@@ -25,3 +25,9 @@ runtime/
 .idea/
 .DS_Store
 Thumbs.db
+
+# Local personal documents and budget workbooks
+*.xlsx
+*.xls
+*.xlsm
+*.csv
